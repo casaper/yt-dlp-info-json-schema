@@ -1,0 +1,39 @@
+{
+  "name": "yt-dlp-info-json-schema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JSON-Schema for the output of yt-dlp --dump-json",
+  "repository": "git@github.com:casaper/yt-dlp-info-json-schema.git",
+  "license": "UNLICENSED",
+  "author": "Kaspar V. <me@casaper.dev>",
+  "scripts": {
+    "fmt:prettier": "prettier -w '**/*.{json,md,sh,zsh}'",
+    "fmt:eslint": "eslint --fix '**/*.{ts,mts,js,mjs}'",
+    "fmt": "yarn fmt:prettier && yarn fmt:eslint"
+  },
+  "dependencies": {
+    "ts-json-schema-generator": "^2.4.0",
+    "tslib": "^2.8.1",
+    "tsx": "^4.20.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@eslint/json": "^0.13.2",
+    "@types/node": "^24.5.2",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-formatter-unix": "^8.40.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "globals": "^16.4.0",
+    "jiti": "^2.6.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-sh": "^0.18.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.1"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "engineStrict": true
+}
