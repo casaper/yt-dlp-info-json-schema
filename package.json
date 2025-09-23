@@ -9,7 +9,8 @@
   "scripts": {
     "fmt:prettier": "prettier -w '**/*.{json,md,sh,zsh}'",
     "fmt:eslint": "eslint --fix '**/*.{ts,mts,js,mjs}'",
-    "fmt": "yarn fmt:prettier && yarn fmt:eslint"
+    "fmt": "yarn fmt:prettier && yarn fmt:eslint",
+    "build": "ts-json-schema-generator --markdown-description --additional-properties --path 'src/**/*.ts' --type 'YtDlpInfo' --jsDoc extended  --out src/yt-dlp-info.schema.json"
   },
   "dependencies": {
     "ts-json-schema-generator": "^2.4.0",

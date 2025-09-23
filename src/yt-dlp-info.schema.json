@@ -1,0 +1,2181 @@
+{
+  "$ref": "#/definitions/YtDlpInfo",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "Comment": {
+      "anyOf": [
+        {
+          "properties": {
+            "author": {
+              "description": "human-readable name of the comment author",
+              "markdownDescription": "human-readable name of the comment author",
+              "type": "string"
+            },
+            "author_id": {
+              "description": "user ID of the comment author",
+              "markdownDescription": "user ID of the comment author",
+              "type": "string"
+            },
+            "author_is_uploader": {
+              "description": "Whether the comment is made by  the video uploader",
+              "markdownDescription": "Whether the comment is made by  the video uploader",
+              "type": "boolean"
+            },
+            "author_is_verified": {
+              "description": "Whether the author is verified on the platform",
+              "markdownDescription": "Whether the author is verified on the platform",
+              "type": "boolean"
+            },
+            "author_thumbnail": {
+              "description": "The thumbnail of the comment author",
+              "markdownDescription": "The thumbnail of the comment author",
+              "type": "string"
+            },
+            "author_url": {
+              "description": "The url to the comment author's page",
+              "markdownDescription": "The url to the comment author's page",
+              "type": "string"
+            },
+            "dislike_count": {
+              "description": "Number of negative ratings of the comment",
+              "markdownDescription": "Number of negative ratings of the comment",
+              "type": "number"
+            },
+            "id": {
+              "description": "Comment ID",
+              "markdownDescription": "Comment ID",
+              "type": "string"
+            },
+            "is_favorited": {
+              "description": "Whether the comment is marked as favorite by the video uploader",
+              "markdownDescription": "Whether the comment is marked as favorite by the video uploader",
+              "type": "boolean"
+            },
+            "is_pinned": {
+              "description": "Whether the comment is pinned to the top of the comments",
+              "markdownDescription": "Whether the comment is pinned to the top of the comments",
+              "type": "boolean"
+            },
+            "like_count": {
+              "description": "Number of positive ratings of the comment",
+              "markdownDescription": "Number of positive ratings of the comment",
+              "type": "number"
+            },
+            "parent": {
+              "description": "ID of the comment this one is replying to. Set to \"root\" to indicate that this is a comment to the original video.",
+              "markdownDescription": "ID of the comment this one is replying to.\nSet to \"root\" to indicate that this is a comment to the original video.",
+              "type": "string"
+            },
+            "text": {
+              "description": "Plain text of the comment",
+              "markdownDescription": "Plain text of the comment",
+              "type": "string"
+            },
+            "timestamp": {
+              "description": "UNIX timestamp of comment",
+              "markdownDescription": "UNIX timestamp of comment",
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        {
+          "properties": {
+            "author": {
+              "description": "human-readable name of the comment author",
+              "markdownDescription": "human-readable name of the comment author",
+              "type": "string"
+            },
+            "author_id": {
+              "description": "user ID of the comment author",
+              "markdownDescription": "user ID of the comment author",
+              "type": "string"
+            },
+            "author_is_uploader": {
+              "description": "Whether the comment is made by  the video uploader",
+              "markdownDescription": "Whether the comment is made by  the video uploader",
+              "type": "boolean"
+            },
+            "author_is_verified": {
+              "description": "Whether the author is verified on the platform",
+              "markdownDescription": "Whether the author is verified on the platform",
+              "type": "boolean"
+            },
+            "author_thumbnail": {
+              "description": "The thumbnail of the comment author",
+              "markdownDescription": "The thumbnail of the comment author",
+              "type": "string"
+            },
+            "author_url": {
+              "description": "The url to the comment author's page",
+              "markdownDescription": "The url to the comment author's page",
+              "type": "string"
+            },
+            "dislike_count": {
+              "description": "Number of negative ratings of the comment",
+              "markdownDescription": "Number of negative ratings of the comment",
+              "type": "number"
+            },
+            "html": {
+              "description": "Comment as HTML",
+              "markdownDescription": "Comment as HTML",
+              "type": "string"
+            },
+            "id": {
+              "description": "Comment ID",
+              "markdownDescription": "Comment ID",
+              "type": "string"
+            },
+            "is_favorited": {
+              "description": "Whether the comment is marked as favorite by the video uploader",
+              "markdownDescription": "Whether the comment is marked as favorite by the video uploader",
+              "type": "boolean"
+            },
+            "is_pinned": {
+              "description": "Whether the comment is pinned to the top of the comments",
+              "markdownDescription": "Whether the comment is pinned to the top of the comments",
+              "type": "boolean"
+            },
+            "like_count": {
+              "description": "Number of positive ratings of the comment",
+              "markdownDescription": "Number of positive ratings of the comment",
+              "type": "number"
+            },
+            "parent": {
+              "description": "ID of the comment this one is replying to. Set to \"root\" to indicate that this is a comment to the original video.",
+              "markdownDescription": "ID of the comment this one is replying to.\nSet to \"root\" to indicate that this is a comment to the original video.",
+              "type": "string"
+            },
+            "timestamp": {
+              "description": "UNIX timestamp of comment",
+              "markdownDescription": "UNIX timestamp of comment",
+              "type": "number"
+            }
+          },
+          "type": "object"
+        }
+      ]
+    },
+    "Format": {
+      "properties": {
+        "abr": {
+          "description": "Average audio bitrate in kbps (1000 bits/sec)",
+          "markdownDescription": "Average audio bitrate in kbps (1000 bits/sec)",
+          "type": ["number", "null"]
+        },
+        "acodec": {
+          "description": "Name of the audio codec in use",
+          "markdownDescription": "Name of the audio codec in use",
+          "type": "string"
+        },
+        "aext": {
+          "enum": ["m4a", "aac", "mp3", "ogg", "opus", "weba", "webm"],
+          "type": "string"
+        },
+        "app": {
+          "type": "string"
+        },
+        "aspect_ratio": {
+          "description": "Aspect ratio of the video, if known Automatically calculated from width and height",
+          "markdownDescription": "Aspect ratio of the video, if known\nAutomatically calculated from width and height",
+          "type": ["number", "null"]
+        },
+        "asr": {
+          "description": "Audio sampling rate in Hertz",
+          "markdownDescription": "Audio sampling rate in Hertz",
+          "type": ["number", "null"]
+        },
+        "audio_bitrate": {
+          "deprecated": "Use \"{@link Format.abr }\" instead.",
+          "description": "Average audio bitrate in kbps (1000 bits/sec)",
+          "markdownDescription": "Average audio bitrate in kbps (1000 bits/sec)",
+          "type": ["number", "null"]
+        },
+        "audio_channels": {
+          "description": "Number of audio channels",
+          "markdownDescription": "Number of audio channels",
+          "type": ["number", "null"]
+        },
+        "audio_codec": {
+          "deprecated": "Use \"{@link Format.acodec }\" instead.",
+          "description": "Name of the audio codec in use",
+          "markdownDescription": "Name of the audio codec in use",
+          "type": "string"
+        },
+        "audio_ext": {
+          "deprecated": "Use \"{@link Format.aext }\" instead.",
+          "enum": ["m4a", "aac", "mp3", "ogg", "opus", "weba", "webm"],
+          "type": "string"
+        },
+        "available_at": {
+          "description": "Unix timestamp of when a format will be available to download",
+          "markdownDescription": "Unix timestamp of when a format will be available to download",
+          "type": "number"
+        },
+        "container": {
+          "description": "Name of the container format",
+          "markdownDescription": "Name of the container format",
+          "type": "string"
+        },
+        "dimension": {
+          "deprecated": "Use \"{@link Format.res }\" instead.",
+          "description": "resolution Textual description of width and height Automatically calculated from width and height",
+          "examples": ["1920x1080"],
+          "markdownDescription": "resolution Textual description of width and height\nAutomatically calculated from width and height",
+          "type": "string"
+        },
+        "downloader_options": {
+          "description": "A dictionary of downloader options (For internal use only)",
+          "markdownDescription": "A dictionary of downloader options\n(For internal use only)",
+          "properties": {
+            "ffmpeg_args": {
+              "description": "Extra arguments for ffmpeg downloader (input)",
+              "items": {
+                "type": "string"
+              },
+              "markdownDescription": "Extra arguments for ffmpeg downloader (input)",
+              "type": "array"
+            },
+            "ffmpeg_args_out": {
+              "description": "Extra arguments for ffmpeg downloader (output)",
+              "items": {
+                "type": "string"
+              },
+              "markdownDescription": "Extra arguments for ffmpeg downloader (output)",
+              "type": "array"
+            },
+            "http_chunk_size": {
+              "description": "Chunk size for HTTP downloads",
+              "markdownDescription": "Chunk size for HTTP downloads",
+              "type": "number"
+            },
+            "max_quality": {
+              "description": "(NiconicoLiveFD only) Max stream quality string",
+              "markdownDescription": "(NiconicoLiveFD only) Max stream quality string",
+              "type": "string"
+            },
+            "ws": {
+              "description": "(NiconicoLiveFD only) WebSocketResponse",
+              "markdownDescription": "(NiconicoLiveFD only) WebSocketResponse",
+              "type": "object"
+            },
+            "ws_url": {
+              "description": "(NiconicoLiveFD only) Websockets URL",
+              "markdownDescription": "(NiconicoLiveFD only) Websockets URL",
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "dynamic_range": {
+          "description": "The dynamic range of the video. One of: \"SDR\" (None), \"HDR10\", \"HDR10+\", \"HDR12\", \"HLG\", \"DV\"",
+          "enum": ["SDR", "HDR10", "HDR10+", "HDR12", "HLG", "DV"],
+          "markdownDescription": "The dynamic range of the video. One of:\n\"SDR\" (None), \"HDR10\", \"HDR10+\", \"HDR12\", \"HLG\", \"DV\"",
+          "type": "string"
+        },
+        "ext": {
+          "description": "Will be calculated from URL if missing",
+          "markdownDescription": "Will be calculated from URL if missing",
+          "type": "string"
+        },
+        "extension": {
+          "deprecated": "Use \"{@link Format.ext }\" instead.",
+          "description": "Will be calculated from URL if missing",
+          "markdownDescription": "Will be calculated from URL if missing",
+          "type": "string"
+        },
+        "extra_param_to_key_url": {
+          "description": "A query string to append to the URL of the format's HLS AES-128 decryption key. Only applied by the native HLS downloader.",
+          "markdownDescription": "A query string to append to the URL of the format's HLS AES-128 decryption key.\nOnly applied by the native HLS downloader.",
+          "type": "string"
+        },
+        "extra_param_to_segment_url": {
+          "description": "A query string to append to each fragment's URL, or to update each existing query string with. If it is an HLS stream with an AES-128 decryption key, the query parameters will be passed to the key URI as well, unless there is an `extra_param_to_key_url` given, or unless an external key URI is provided via `hls_aes`.\n\nOnly applied by the native HLS/DASH downloaders.",
+          "markdownDescription": "A query string to append to each fragment's URL, or to update each existing query string with.\nIf it is an HLS stream with an AES-128 decryption key, the query parameters will be passed to the key URI as well,\nunless there is an `extra_param_to_key_url` given, or unless an external key URI is provided via `hls_aes`.\n\nOnly applied by the native HLS/DASH downloaders.",
+          "type": "string"
+        },
+        "filesize": {
+          "description": "The number of bytes, if known in advance",
+          "markdownDescription": "The number of bytes, if known in advance",
+          "type": ["number", "null"]
+        },
+        "filesize_approx": {
+          "description": "An estimate for the number of bytes",
+          "markdownDescription": "An estimate for the number of bytes",
+          "type": ["number", "null"]
+        },
+        "flash_version": {
+          "type": "string"
+        },
+        "format": {
+          "description": "A human-readable description of the format (\"mp4 container with h264/opus\"). Calculated from the format_id, width, height. and format_note fields if missing.",
+          "markdownDescription": "A human-readable description of the format\n(\"mp4 container with h264/opus\").\nCalculated from the format_id, width, height.\nand format_note fields if missing.",
+          "type": "string"
+        },
+        "format_id": {
+          "description": "A short description of the format (\"mp4_h264_opus\" or \"19\"). Technically optional, but strongly recommended.",
+          "markdownDescription": "A short description of the format\n(\"mp4_h264_opus\" or \"19\").\nTechnically optional, but strongly recommended.",
+          "type": "string"
+        },
+        "format_index": {
+          "examples": ["Englisch - UT Englisch [OmU-ANG]"],
+          "type": "null"
+        },
+        "format_note": {
+          "description": "Additional info about the format (\"3D\" or \"DASH video\")",
+          "markdownDescription": "Additional info about the format\n(\"3D\" or \"DASH video\")",
+          "type": "string"
+        },
+        "fps": {
+          "description": "Frame rate",
+          "markdownDescription": "Frame rate",
+          "type": "number"
+        },
+        "fragment_base_url": {
+          "description": "Base URL for fragments. Each fragment's path value (if present) will be relative to this URL.",
+          "markdownDescription": "Base URL for fragments. Each fragment's path\nvalue (if present) will be relative to\nthis URL.",
+          "type": "string"
+        },
+        "fragments": {
+          "description": "A list of fragments of a fragmented media. Each fragment entry must contain either an url or a path. If an url is present it should be considered by a client. Otherwise both path and fragment_base_url must be present. Here is the list of all potential fields:",
+          "items": {
+            "properties": {
+              "duration": {
+                "description": "(optional, int or float)",
+                "markdownDescription": "(optional, int or float)",
+                "type": "number"
+              },
+              "filesize": {
+                "description": "(optional, int)",
+                "markdownDescription": "(optional, int)",
+                "type": "number"
+              },
+              "path": {
+                "description": "fragment's path relative to fragment_base_url",
+                "markdownDescription": "fragment's path relative to fragment_base_url",
+                "type": "string"
+              },
+              "url": {
+                "description": "fragment's URL",
+                "markdownDescription": "fragment's URL",
+                "type": "string"
+              }
+            },
+            "required": ["url", "path"],
+            "type": "object"
+          },
+          "markdownDescription": "A list of fragments of a fragmented media.\nEach fragment entry must contain either an url or a path.\nIf an url is present it should be considered by a client.\nOtherwise both path and fragment_base_url must be present.\nHere is the list of all potential fields:",
+          "type": "array"
+        },
+        "framerate": {
+          "deprecated": "Use \"{@link Format.fps }\" instead.",
+          "description": "Frame rate",
+          "markdownDescription": "Frame rate",
+          "type": "number"
+        },
+        "has_drm": {
+          "description": "True if the format has DRM and cannot be downloaded. 'maybe' if the format may have DRM and has to be tested before download.",
+          "markdownDescription": "True if the format has DRM and cannot be downloaded.\n'maybe' if the format may have DRM and has to be tested before download.",
+          "type": "boolean"
+        },
+        "height": {
+          "description": "Height of the video, if known",
+          "markdownDescription": "Height of the video, if known",
+          "type": "number"
+        },
+        "hls_aes": {
+          "description": "A dictionary of HLS AES-128 decryption information used by the native HLS downloader to override the values in the media playlist when an '#EXT-X-KEY' tag is present in the playlist:",
+          "markdownDescription": "A dictionary of HLS AES-128 decryption information\nused by the native HLS downloader to override the values in the media playlist when\nan '#EXT-X-KEY' tag is present in the playlist:",
+          "properties": {
+            "iv": {
+              "description": "The IV (as hex) used to decrypt fragments",
+              "markdownDescription": "The IV (as hex) used to decrypt fragments",
+              "type": "string"
+            },
+            "key": {
+              "description": "The key (as hex) used to decrypt fragments. If `key` is given, any key URI will be ignored",
+              "markdownDescription": "The key (as hex) used to decrypt fragments.\nIf `key` is given, any key URI will be ignored",
+              "type": "string"
+            },
+            "uri": {
+              "description": "The URI from which the key will be downloaded",
+              "markdownDescription": "The URI from which the key will be downloaded",
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "hls_media_playlist_data": {
+          "description": "The M3U8 media playlist data as a string. Only use if the data must be modified during extraction and the native HLS downloader should bypass requesting the URL. Does not apply if ffmpeg is used as external downloader",
+          "markdownDescription": "The M3U8 media playlist data as a string.\nOnly use if the data must be modified during extraction and\nthe native HLS downloader should bypass requesting the URL.\nDoes not apply if ffmpeg is used as external downloader",
+          "type": "string"
+        },
+        "http_headers": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "A dictionary of additional HTTP headers to add to the request.",
+          "markdownDescription": "A dictionary of additional HTTP headers to add to the request.",
+          "type": "object"
+        },
+        "impersonate": {
+          "$ref": "#/definitions/Impersonate",
+          "description": "Impersonate target(s). Can be any of the following entities:\n- an instance of yt_dlp.networking.impersonate.ImpersonateTarget\n- a string in the format of CLIENT[:OS]\n- a list or a tuple of CLIENT[:OS] strings or ImpersonateTarget instances\n- a boolean value; True means any impersonate target is sufficient",
+          "markdownDescription": "Impersonate target(s). Can be any of the following entities:\n- an instance of yt_dlp.networking.impersonate.ImpersonateTarget\n- a string in the format of CLIENT[:OS]\n- a list or a tuple of CLIENT[:OS] strings or ImpersonateTarget instances\n- a boolean value; True means any impersonate target is sufficient"
+        },
+        "is_dash_periods": {
+          "type": "boolean"
+        },
+        "is_from_start": {
+          "description": "Is a live format that can be downloaded from the start.",
+          "markdownDescription": "Is a live format that can be downloaded from the start.",
+          "type": "boolean"
+        },
+        "lang": {
+          "type": "number"
+        },
+        "language": {
+          "description": "Language code, e.g. \"de\" or \"en-US\".",
+          "markdownDescription": "Language code, e.g. \"de\" or \"en-US\".",
+          "type": "string"
+        },
+        "language_preference": {
+          "description": "Is this in the language mentioned in the URL? 10 if it's what the URL is about,\n-1 for default (don't know),\n-10 otherwise, other values reserved for now.",
+          "markdownDescription": "Is this in the language mentioned in\nthe URL?\n10 if it's what the URL is about,\n-1 for default (don't know),\n-10 otherwise, other values reserved for now.",
+          "type": "number"
+        },
+        "manifest_stream_number": {
+          "description": "(For internal use only) The index of the stream in the manifest file",
+          "markdownDescription": "(For internal use only)\nThe index of the stream in the manifest file",
+          "type": "number"
+        },
+        "manifest_url": {
+          "description": "The URL of the manifest file in case of fragmented media:   - for HLS - URL of the M3U8 master playlist,   - for HDS - URL of the F4M manifest,   - for DASH - URL of the MPD manifest,   - for MSS - URL of the ISM manifest.",
+          "markdownDescription": "The URL of the manifest file in case of\nfragmented media:\n  - for HLS - URL of the M3U8 master playlist,\n  - for HDS - URL of the F4M manifest,\n  - for DASH - URL of the MPD manifest,\n  - for MSS - URL of the ISM manifest.",
+          "type": "string"
+        },
+        "no_resume": {
+          "description": "The server does not support resuming the (HTTP or RTMP) download. Boolean.",
+          "markdownDescription": "The server does not support resuming the\n(HTTP or RTMP) download. Boolean.",
+          "type": "boolean"
+        },
+        "page_url": {
+          "type": "string"
+        },
+        "play_path": {
+          "type": "string"
+        },
+        "player_url": {
+          "description": "SWF Player URL (used for rtmpdump).",
+          "markdownDescription": "SWF Player URL (used for rtmpdump).",
+          "type": "string"
+        },
+        "preference": {
+          "description": "Order number of this format. If this field is present and not None, the formats get sorted by this field, regardless of all other values.\n-1 for default (order by other properties),\n-2 or smaller for less than default. < -1000 to hide the format (if there is another one which is strictly better)",
+          "markdownDescription": "Order number of this format. If this field is\npresent and not None, the formats get sorted\nby this field, regardless of all other values.\n-1 for default (order by other properties),\n-2 or smaller for less than default.\n< -1000 to hide the format (if there is\nanother one which is strictly better)",
+          "type": ["string", "null"]
+        },
+        "proto": {
+          "type": "string"
+        },
+        "protocol": {
+          "description": "The protocol that will be used for the actual download, lower-case. One of \"http\", \"https\" or one of the protocols defined in downloader.PROTOCOL_MAP",
+          "examples": ["m3u8_native"],
+          "markdownDescription": "The protocol that will be used for the actual download, lower-case. One of \"http\", \"https\" or\none of the protocols defined in downloader.PROTOCOL_MAP",
+          "type": "string"
+        },
+        "quality": {
+          "description": "Order number of the video quality of this format, irrespective of the file format.\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "markdownDescription": "Order number of the video quality of this\nformat, irrespective of the file format.\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "type": "null"
+        },
+        "request_data": {
+          "description": "Data to send in POST request to the URL",
+          "markdownDescription": "Data to send in POST request to the URL",
+          "type": "string"
+        },
+        "res": {
+          "description": "resolution Textual description of width and height Automatically calculated from width and height",
+          "examples": ["1920x1080"],
+          "markdownDescription": "resolution Textual description of width and height\nAutomatically calculated from width and height",
+          "type": "string"
+        },
+        "resolution": {
+          "deprecated": "Use \"{@link Format.res }\" instead.",
+          "description": "resolution Textual description of width and height Automatically calculated from width and height",
+          "examples": ["1920x1080"],
+          "markdownDescription": "resolution Textual description of width and height\nAutomatically calculated from width and height",
+          "type": "string"
+        },
+        "rtmp_conn": {
+          "type": "string"
+        },
+        "rtmp_live": {
+          "type": "string"
+        },
+        "rtmp_protocol": {
+          "type": "string"
+        },
+        "rtmp_real_time": {
+          "type": "string"
+        },
+        "samplerate": {
+          "deprecated": "Use \"{@link Format.asr }\" instead.",
+          "description": "Audio sampling rate in Hertz",
+          "markdownDescription": "Audio sampling rate in Hertz",
+          "type": ["number", "null"]
+        },
+        "source": {
+          "description": "Order number for this video source (quality takes higher priority)\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "markdownDescription": "Order number for this video source\n(quality takes higher priority)\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "type": ["number", "null"]
+        },
+        "source_preference": {
+          "description": "Order number for this video source (quality takes higher priority)\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "markdownDescription": "Order number for this video source\n(quality takes higher priority)\n-1 for default (order by other properties),\n-2 or smaller for less than default.",
+          "type": ["number", "null"]
+        },
+        "stretched_ratio": {
+          "description": "If given and not 1, indicates that the video's pixels are not square. width : height ratio as float.",
+          "markdownDescription": "If given and not 1, indicates that the\nvideo's pixels are not square.\nwidth : height ratio as float.",
+          "type": "number"
+        },
+        "tbr": {
+          "description": "Average bitrate of audio and video in kbps (1000 bits/sec)",
+          "markdownDescription": "Average bitrate of audio and video in kbps (1000 bits/sec)",
+          "type": ["number", "null"]
+        },
+        "tc_url": {
+          "type": "string"
+        },
+        "total_bitrate": {
+          "deprecated": "Use \"{@link Format.tbr }\" instead.",
+          "description": "Average bitrate of audio and video in kbps (1000 bits/sec)",
+          "markdownDescription": "Average bitrate of audio and video in kbps (1000 bits/sec)",
+          "type": ["number", "null"]
+        },
+        "url": {
+          "description": "The mandatory URL representing the media:\n- for plain file media - HTTP URL of this file,\n- for RTMP - RTMP URL,\n- for HLS - URL of the M3U8 media playlist,\n- for HDS - URL of the F4M manifest,\n- for DASH   - HTTP URL to plain file media (in case of     unfragmented media)   - URL of the MPD manifest or base URL     representing the media if MPD manifest     is parsed from a string (in case of     fragmented media)\n- for MSS - URL of the ISM manifest.",
+          "markdownDescription": "The mandatory URL representing the media:\n- for plain file media - HTTP URL of this file,\n- for RTMP - RTMP URL,\n- for HLS - URL of the M3U8 media playlist,\n- for HDS - URL of the F4M manifest,\n- for DASH\n  - HTTP URL to plain file media (in case of\n    unfragmented media)\n  - URL of the MPD manifest or base URL\n    representing the media if MPD manifest\n    is parsed from a string (in case of\n    fragmented media)\n- for MSS - URL of the ISM manifest.",
+          "type": "string"
+        },
+        "vbr": {
+          "description": "Average video bitrate in kbps (1000 bits/sec)",
+          "markdownDescription": "Average video bitrate in kbps (1000 bits/sec)",
+          "type": "number"
+        },
+        "vcodec": {
+          "description": "Name of the video codec in use",
+          "markdownDescription": "Name of the video codec in use",
+          "type": "string"
+        },
+        "vext": {
+          "enum": ["mp4", "mov", "webm", "flv"],
+          "type": "string"
+        },
+        "video_bitrate": {
+          "deprecated": "Use \"{@link Format.vbr }\" instead.",
+          "description": "Average video bitrate in kbps (1000 bits/sec)",
+          "markdownDescription": "Average video bitrate in kbps (1000 bits/sec)",
+          "type": "number"
+        },
+        "video_codec": {
+          "deprecated": "Use \"{@link Format.vcodec }\" instead.",
+          "description": "Name of the video codec in use",
+          "markdownDescription": "Name of the video codec in use",
+          "type": "string"
+        },
+        "video_ext": {
+          "deprecated": "Use \"{@link Format.vext }\" instead.",
+          "enum": ["mp4", "mov", "webm", "flv"],
+          "type": "string"
+        },
+        "width": {
+          "description": "Width of the video, if known",
+          "markdownDescription": "Width of the video, if known",
+          "type": "number"
+        }
+      },
+      "required": [
+        "url",
+        "format_index",
+        "manifest_url",
+        "ext",
+        "extension",
+        "format",
+        "format_id",
+        "format_note",
+        "aspect_ratio",
+        "res",
+        "dimension",
+        "resolution",
+        "tbr",
+        "total_bitrate",
+        "abr",
+        "audio_bitrate",
+        "vbr",
+        "video_bitrate",
+        "vcodec",
+        "video_codec",
+        "protocol",
+        "proto",
+        "language_preference",
+        "lang",
+        "quality",
+        "http_headers"
+      ],
+      "type": "object"
+    },
+    "Impersonate": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "properties": {
+            "client": {
+              "type": ["string", "null"]
+            },
+            "os": {
+              "type": ["string", "null"]
+            },
+            "os_version": {
+              "type": ["string", "null"]
+            },
+            "version": {
+              "type": ["string", "null"]
+            }
+          },
+          "required": ["client", "version", "os", "os_version"],
+          "type": "object"
+        }
+      ],
+      "description": "Impersonate target(s). Can be any of the following entities:\n- an instance of yt_dlp.networking.impersonate.ImpersonateTarget\n- a string in the format of CLIENT[:OS]\n- a list or a tuple of CLIENT[:OS] strings or ImpersonateTarget instances\n- a boolean value; True means any impersonate target is sufficient",
+      "markdownDescription": "Impersonate target(s). Can be any of the following entities:\n- an instance of yt_dlp.networking.impersonate.ImpersonateTarget\n- a string in the format of CLIENT[:OS]\n- a list or a tuple of CLIENT[:OS] strings or ImpersonateTarget instances\n- a boolean value; True means any impersonate target is sufficient"
+    },
+    "PlaylistEntry": {
+      "properties": {
+        "__last_playlist_index": {
+          "type": ["number", "null"]
+        },
+        "__post_extractor": {
+          "$comment": "() => { [key in string]: unknown }",
+          "description": "A function to be called just before the metadata is written to either disk, logger or console. The function must return a dict which will be added to the info_dict. This is useful for additional information that is time-consuming to extract. Note that the fields thus extracted will not be available to output template and match_filter. So, only \"comments\" and \"comment_count\" are currently allowed to be extracted via this method.",
+          "markdownDescription": "A function to be called just before the metadata is written to either disk, logger or console.\nThe function must return a dict which will be added to the info_dict.\nThis is useful for additional information that is time-consuming to extract.\nNote that the fields thus extracted will not be available to output template and match_filter.\nSo, only \"comments\" and \"comment_count\" are currently allowed to be extracted via this method."
+        },
+        "_format_sort_fields": {
+          "description": "A list of fields to use for sorting formats",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of fields to use for sorting formats",
+          "type": "array"
+        },
+        "_old_archive_ids": {
+          "description": "A list of old archive ids needed for backward compatibility. Use yt_dlp.utils.make_archive_id to generate ids",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of old archive ids needed for backward compatibility.\nUse yt_dlp.utils.make_archive_id to generate ids",
+          "type": "array"
+        },
+        "age_limit": {
+          "description": "Age restriction for the video, as an integer (years)",
+          "markdownDescription": "Age restriction for the video, as an integer (years)",
+          "type": "number"
+        },
+        "album": {
+          "description": "Title of the album the track belongs to.",
+          "markdownDescription": "Title of the album the track belongs to.",
+          "type": "string"
+        },
+        "album_artist": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.album_artists }\" instead.",
+          "description": "All artists appeared on the album, comma-separated.",
+          "markdownDescription": "All artists appeared on the album, comma-separated.",
+          "type": "string"
+        },
+        "album_artists": {
+          "description": "List of all artists appeared on the album. E.g. [\"Ash Borer\", \"Fell Voices\"] or [\"Various Artists\"]. Useful for splits and compilations.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of all artists appeared on the album.\nE.g. [\"Ash Borer\", \"Fell Voices\"] or [\"Various Artists\"].\nUseful for splits and compilations.",
+          "type": "array"
+        },
+        "album_type": {
+          "description": "Type of the album (e.g. \"Demo\", \"Full-length\", \"Split\", \"Compilation\", etc).",
+          "markdownDescription": "Type of the album (e.g. \"Demo\", \"Full-length\", \"Split\", \"Compilation\", etc).",
+          "type": "string"
+        },
+        "alt_title": {
+          "description": "A secondary title of the video.",
+          "markdownDescription": "A secondary title of the video.",
+          "type": "string"
+        },
+        "artist": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.artists }\" instead.",
+          "description": "Artist(s) of the track, comma-separated.",
+          "markdownDescription": "Artist(s) of the track, comma-separated.",
+          "type": "string"
+        },
+        "artists": {
+          "description": "List of artists of the track.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of artists of the track.",
+          "type": "array"
+        },
+        "automatic_captions": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/definitions/Subformat"
+            },
+            "type": "array"
+          },
+          "description": "Like 'subtitles'; contains automatically generated captions instead of normal subtitles",
+          "markdownDescription": "Like 'subtitles'; contains automatically generated captions instead of normal subtitles",
+          "type": "object"
+        },
+        "availability": {
+          "description": "Under what condition the video is available. One of:\n- 'private'\n- 'premium_only'\n- 'subscriber_only'\n- 'needs_auth'\n- 'unlisted'\n- 'public' Use 'InfoExtractor._availability' to set it",
+          "enum": [
+            "private",
+            "premium_only",
+            "subscriber_only",
+            "needs_auth",
+            "unlisted",
+            "public"
+          ],
+          "markdownDescription": "Under what condition the video is available.\nOne of:\n- 'private'\n- 'premium_only'\n- 'subscriber_only'\n- 'needs_auth'\n- 'unlisted'\n- 'public'\nUse 'InfoExtractor._availability' to set it",
+          "type": "string"
+        },
+        "average_rating": {
+          "description": "Average rating given by users, the scale used depends on the webpage",
+          "markdownDescription": "Average rating given by users, the scale used depends on the webpage",
+          "type": "number"
+        },
+        "cast": {
+          "description": "A list of the video cast",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of the video cast",
+          "type": "array"
+        },
+        "categories": {
+          "description": "A list of categories that the video falls in",
+          "examples": [["Sports", "Berlin"]],
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of categories that the video falls in",
+          "type": "array"
+        },
+        "channel": {
+          "description": "Full name of the channel the video is uploaded on. Note that channel fields may or may not repeat uploader fields. This depends on a particular extractor.",
+          "markdownDescription": "Full name of the channel the video is uploaded on.\nNote that channel fields may or may not repeat uploader fields.\nThis depends on a particular extractor.",
+          "type": "string"
+        },
+        "channel_follower_count": {
+          "description": "Number of followers of the channel.",
+          "markdownDescription": "Number of followers of the channel.",
+          "type": "number"
+        },
+        "channel_id": {
+          "description": "Id of the channel.",
+          "markdownDescription": "Id of the channel.",
+          "type": "string"
+        },
+        "channel_is_verified": {
+          "description": "Whether the channel is verified on the platform.",
+          "markdownDescription": "Whether the channel is verified on the platform.",
+          "type": "boolean"
+        },
+        "channel_url": {
+          "description": "Full URL to a channel webpage.",
+          "markdownDescription": "Full URL to a channel webpage.",
+          "type": "string"
+        },
+        "chapter": {
+          "description": "Name or title of the chapter the video belongs to.",
+          "markdownDescription": "Name or title of the chapter the video belongs to.",
+          "type": "string"
+        },
+        "chapter_id": {
+          "description": "Id of the chapter the video belongs to, as a unicode string.",
+          "markdownDescription": "Id of the chapter the video belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "chapter_number": {
+          "description": "Number of the chapter the video belongs to, as an integer.",
+          "markdownDescription": "Number of the chapter the video belongs to, as an integer.",
+          "type": "number"
+        },
+        "chapters": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "properties": {
+              "end_time": {
+                "description": "The end time of the chapter in seconds (optional: core code can determine this value from the next chapter's start_time or the video's duration)",
+                "markdownDescription": "The end time of the chapter in seconds\n(optional: core code can determine this value from the next chapter's start_time or the video's duration)",
+                "type": "number"
+              },
+              "start_time": {
+                "description": "The start time of the chapter in seconds",
+                "markdownDescription": "The start time of the chapter in seconds",
+                "type": "number"
+              },
+              "title": {
+                "description": "The title of the chapter",
+                "markdownDescription": "The title of the chapter",
+                "type": "string"
+              }
+            },
+            "required": ["start_time"],
+            "type": "object"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "columns": {
+          "description": "Number of columns in each storyboard fragment, as an integer",
+          "markdownDescription": "Number of columns in each storyboard fragment, as an integer",
+          "type": "number"
+        },
+        "comment_count": {
+          "description": "Number of comments on the video",
+          "markdownDescription": "Number of comments on the video",
+          "type": "number"
+        },
+        "comments": {
+          "description": "A list of comments, each with one or more of the following properties",
+          "items": {
+            "$ref": "#/definitions/Comment"
+          },
+          "markdownDescription": "A list of comments, each with one or more of the following properties",
+          "type": "array"
+        },
+        "composer": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.composers }\" instead.",
+          "description": "Composer(s) of the piece, comma-separated.",
+          "markdownDescription": "Composer(s) of the piece, comma-separated.",
+          "type": "string"
+        },
+        "composers": {
+          "description": "List of composers of the piece.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of composers of the piece.",
+          "type": "array"
+        },
+        "concurrent_view_count": {
+          "description": "How many users are currently watching the video on the platform.",
+          "markdownDescription": "How many users are currently watching the video on the platform.",
+          "type": "number"
+        },
+        "creator": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.creators }\" instead.",
+          "description": "The creator of the video.",
+          "markdownDescription": "The creator of the video.",
+          "type": "string"
+        },
+        "creators": {
+          "description": "List of creators of the video.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of creators of the video.",
+          "type": "array"
+        },
+        "description": {
+          "description": "Full video description.",
+          "markdownDescription": "Full video description.",
+          "type": "string"
+        },
+        "direct": {
+          "description": "True if a direct video file was given (must only be set by GenericIE)",
+          "markdownDescription": "True if a direct video file was given (must only be set by GenericIE)",
+          "type": "boolean"
+        },
+        "disc_number": {
+          "description": "Number of the disc or other physical medium the track belongs to, as an integer.",
+          "markdownDescription": "Number of the disc or other physical medium the track belongs to, as an integer.",
+          "type": "number"
+        },
+        "dislike_count": {
+          "description": "Number of negative ratings of the video",
+          "markdownDescription": "Number of negative ratings of the video",
+          "type": "number"
+        },
+        "display_id": {
+          "description": "An alternative identifier for the video, not necessarily unique, but available before title. Typically, id is something like: \"4234987\", title \"Dancing naked mole rats\", and display_id \"dancing-naked-mole-rats\"",
+          "markdownDescription": "An alternative identifier for the video, not necessarily unique, but available before title.\nTypically, id is something like:\n\"4234987\", title \"Dancing naked mole rats\", and display_id \"dancing-naked-mole-rats\"",
+          "type": "string"
+        },
+        "duration": {
+          "description": "Length of the video in seconds, as an integer or float.",
+          "markdownDescription": "Length of the video in seconds, as an integer or float.",
+          "type": "number"
+        },
+        "end_time": {
+          "description": "Time in seconds where the reproduction should end, as specified in the URL.",
+          "markdownDescription": "Time in seconds where the reproduction should end, as specified in the URL.",
+          "type": "number"
+        },
+        "episode": {
+          "description": "Title of the video episode. Unlike mandatory video title field, this field should denote the exact title of the video episode without any kind of decoration.",
+          "markdownDescription": "Title of the video episode. Unlike mandatory video title field,\nthis field should denote the exact title of the video episode without any kind of decoration.",
+          "type": "string"
+        },
+        "episode_id": {
+          "description": "Id of the video episode, as a unicode string.",
+          "markdownDescription": "Id of the video episode, as a unicode string.",
+          "type": "string"
+        },
+        "episode_number": {
+          "description": "Number of the video episode within a season, as an integer.",
+          "markdownDescription": "Number of the video episode within a season, as an integer.",
+          "type": "number"
+        },
+        "ext": {
+          "description": "Video filename extension.",
+          "markdownDescription": "Video filename extension.",
+          "type": "string"
+        },
+        "extractor": {
+          "type": "string"
+        },
+        "extractor_key": {
+          "type": "string"
+        },
+        "format": {
+          "description": "The video format, defaults to ext (used for --get-format)",
+          "markdownDescription": "The video format, defaults to ext (used for --get-format)",
+          "type": "string"
+        },
+        "formats": {
+          "description": "A list of dictionaries for each format available, ordered from worst to best quality.",
+          "items": {
+            "$ref": "#/definitions/Format"
+          },
+          "markdownDescription": "A list of dictionaries for each format available, ordered from worst to best quality.",
+          "type": "array"
+        },
+        "genre": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.genres }\" instead.",
+          "description": "Genre(s) of the track, comma-separated.",
+          "markdownDescription": "Genre(s) of the track, comma-separated.",
+          "type": "string"
+        },
+        "genres": {
+          "description": "List of genres of the track.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of genres of the track.",
+          "type": "array"
+        },
+        "heatmap": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "properties": {
+              "end_time": {
+                "description": "The end time of the data point in seconds",
+                "markdownDescription": "The end time of the data point in seconds",
+                "type": "number"
+              },
+              "start_time": {
+                "description": "The start time of the data point in seconds",
+                "markdownDescription": "The start time of the data point in seconds",
+                "type": "number"
+              },
+              "value": {
+                "description": "The normalized value of the data point (float between 0 and 1)",
+                "markdownDescription": "The normalized value of the data point (float between 0 and 1)",
+                "type": "number"
+              }
+            },
+            "required": ["start_time", "end_time", "value"],
+            "type": "object"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "id": {
+          "type": "string"
+        },
+        "is_live": {
+          "description": "Whether this video is a live stream that goes on instead of a fixed-length video.",
+          "markdownDescription": "Whether this video is a live stream that goes on instead of a fixed-length video.",
+          "type": "boolean"
+        },
+        "license": {
+          "description": "License name the video is licensed under.",
+          "markdownDescription": "License name the video is licensed under.",
+          "type": "string"
+        },
+        "like_count": {
+          "description": "Number of positive ratings of the video",
+          "markdownDescription": "Number of positive ratings of the video",
+          "type": "number"
+        },
+        "live_status": {
+          "description": "One of:\n- None (=unknown)\n- 'is_live'\n- 'is_upcoming'\n- 'was_live'\n- 'not_live'\n- 'post_live' (was live, but VOD is not yet processed)\n\nIf absent, automatically set from is_live, was_live",
+          "enum": [
+            "is_live",
+            "is_upcoming",
+            "was_live",
+            "not_live",
+            "post_live",
+            null
+          ],
+          "markdownDescription": "One of:\n- None (=unknown)\n- 'is_live'\n- 'is_upcoming'\n- 'was_live'\n- 'not_live'\n- 'post_live' (was live, but VOD is not yet processed)\n\nIf absent, automatically set from is_live, was_live",
+          "type": ["string", "null"]
+        },
+        "location": {
+          "description": "Physical location where the video was filmed.",
+          "markdownDescription": "Physical location where the video was filmed.",
+          "type": "string"
+        },
+        "media_type": {
+          "description": "The type of media as classified by the site, e.g. \"episode\", \"clip\", \"trailer\"",
+          "markdownDescription": "The type of media as classified by the site,\ne.g. \"episode\", \"clip\", \"trailer\"",
+          "type": "string"
+        },
+        "modified_date": {
+          "description": "The date (YYYYMMDD) when the video was last modified in UTC. If not explicitly set, calculated from modified_timestamp",
+          "markdownDescription": "The date (YYYYMMDD) when the video was last modified in UTC.\nIf not explicitly set, calculated from modified_timestamp",
+          "type": "string"
+        },
+        "modified_timestamp": {
+          "description": "UNIX timestamp of the moment the video was last modified.",
+          "markdownDescription": "UNIX timestamp of the moment the video was last modified.",
+          "type": "number"
+        },
+        "n_entries": {
+          "type": ["number", "null"]
+        },
+        "original_url": {
+          "type": "string"
+        },
+        "playable_in_embed": {
+          "description": "Whether this video is allowed to play in embedded players on other sites. Can be True (=always allowed), False (=never allowed), None (=unknown), or a string specifying the criteria for embedability; e.g. 'whitelist'",
+          "markdownDescription": "Whether this video is allowed to play in embedded players on other sites. Can be True (=always allowed),\nFalse (=never allowed), None (=unknown), or a string specifying the criteria for embedability; e.g. 'whitelist'",
+          "type": ["boolean", "null", "string"]
+        },
+        "player_url": {
+          "description": "SWF Player URL (used for rtmpdump).",
+          "markdownDescription": "SWF Player URL (used for rtmpdump).",
+          "type": "string"
+        },
+        "playlist": {
+          "type": ["string", "null"]
+        },
+        "playlist_autonumber": {
+          "type": "number"
+        },
+        "playlist_channel": {
+          "type": ["string", "null"]
+        },
+        "playlist_channel_id": {
+          "type": ["string", "null"]
+        },
+        "playlist_count": {
+          "type": "number"
+        },
+        "playlist_id": {
+          "type": "string"
+        },
+        "playlist_index": {
+          "type": ["number", "null"]
+        },
+        "playlist_title": {
+          "type": ["string", "null"]
+        },
+        "playlist_uploader": {
+          "type": ["string", "null"]
+        },
+        "playlist_uploader_id": {
+          "type": ["string", "null"]
+        },
+        "playlist_webpage_url": {
+          "type": "string"
+        },
+        "release_date": {
+          "description": "The date (YYYYMMDD) when the video was released in UTC. If not explicitly set, calculated from release_timestamp",
+          "markdownDescription": "The date (YYYYMMDD) when the video was released in UTC.\nIf not explicitly set, calculated from release_timestamp",
+          "type": "string"
+        },
+        "release_timestamp": {
+          "description": "UNIX timestamp of the moment the video was released. If it is not clear whether to use timestamp or this, use the former",
+          "markdownDescription": "UNIX timestamp of the moment the video was released.\nIf it is not clear whether to use timestamp or this, use the former",
+          "type": "number"
+        },
+        "release_year": {
+          "description": "Year (YYYY) as integer when the video or album was released. To be used if no exact release date is known. If not explicitly set, calculated from release_date.",
+          "markdownDescription": "Year (YYYY) as integer when the video or album was released.\nTo be used if no exact release date is known.\nIf not explicitly set, calculated from release_date.",
+          "type": "number"
+        },
+        "repost_count": {
+          "description": "Number of reposts of the video",
+          "markdownDescription": "Number of reposts of the video",
+          "type": "number"
+        },
+        "rows": {
+          "description": "Number of rows in each storyboard fragment, as an integer",
+          "markdownDescription": "Number of rows in each storyboard fragment, as an integer",
+          "type": "number"
+        },
+        "season": {
+          "description": "Title of the season the video episode belongs to.",
+          "markdownDescription": "Title of the season the video episode belongs to.",
+          "type": "string"
+        },
+        "season_id": {
+          "description": "Id of the season the video episode belongs to, as a unicode string.",
+          "markdownDescription": "Id of the season the video episode belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "season_number": {
+          "description": "Number of the season the video episode belongs to, as an integer.",
+          "markdownDescription": "Number of the season the video episode belongs to, as an integer.",
+          "type": "number"
+        },
+        "section_end": {
+          "description": "End time of the section in seconds",
+          "markdownDescription": "End time of the section in seconds",
+          "type": "number"
+        },
+        "section_start": {
+          "description": "Start time of the section in seconds",
+          "markdownDescription": "Start time of the section in seconds",
+          "type": "number"
+        },
+        "series": {
+          "description": "Title of the series or programme the video episode belongs to.",
+          "markdownDescription": "Title of the series or programme the video episode belongs to.",
+          "type": "string"
+        },
+        "series_id": {
+          "description": "Id of the series or programme the video episode belongs to, as a unicode string.",
+          "markdownDescription": "Id of the series or programme the video episode belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "start_time": {
+          "description": "Time in seconds where the reproduction should start, as specified in the URL.",
+          "markdownDescription": "Time in seconds where the reproduction should start, as specified in the URL.",
+          "type": "number"
+        },
+        "subtitles": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/definitions/Subformat"
+            },
+            "type": "array"
+          },
+          "description": "The available subtitles as a dictionary in the format {tag: subformats}. \"tag\" is usually a language code, and \"subformats\" is a list sorted from lower to higher preference",
+          "markdownDescription": "The available subtitles as a dictionary in the format {tag: subformats}.\n\"tag\" is usually a language code, and \"subformats\" is a list sorted from lower to higher preference",
+          "type": "object"
+        },
+        "tags": {
+          "description": "A list of tags assigned to the video",
+          "examples": [["sweden", "pop music"]],
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of tags assigned to the video",
+          "type": "array"
+        },
+        "thumbnail": {
+          "description": "Full URL to a video thumbnail image.",
+          "markdownDescription": "Full URL to a video thumbnail image.",
+          "type": "string"
+        },
+        "thumbnails": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "$ref": "#/definitions/Thumbnail"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "timestamp": {
+          "description": "UNIX timestamp of the moment the video was uploaded",
+          "markdownDescription": "UNIX timestamp of the moment the video was uploaded",
+          "type": "number"
+        },
+        "title": {
+          "type": "string"
+        },
+        "track": {
+          "description": "Title of the track.",
+          "markdownDescription": "Title of the track.",
+          "type": "string"
+        },
+        "track_id": {
+          "description": "Id of the track (useful in case of custom indexing, e.g. 6.iii), as a unicode string.",
+          "markdownDescription": "Id of the track (useful in case of custom indexing, e.g. 6.iii), as a unicode string.",
+          "type": "string"
+        },
+        "track_number": {
+          "description": "Number of the track within an album or a disc, as an integer.",
+          "markdownDescription": "Number of the track within an album or a disc, as an integer.",
+          "type": "number"
+        },
+        "upload_date": {
+          "description": "Video upload date in UTC (YYYYMMDD). If not explicitly set, calculated from timestamp",
+          "markdownDescription": "Video upload date in UTC (YYYYMMDD).\nIf not explicitly set, calculated from timestamp",
+          "type": "string"
+        },
+        "uploader": {
+          "description": "Full name of the video uploader.",
+          "markdownDescription": "Full name of the video uploader.",
+          "type": "string"
+        },
+        "uploader_id": {
+          "description": "Nickname or id of the video uploader.",
+          "markdownDescription": "Nickname or id of the video uploader.",
+          "type": "string"
+        },
+        "uploader_url": {
+          "description": "Full URL to a personal webpage of the video uploader.",
+          "markdownDescription": "Full URL to a personal webpage of the video uploader.",
+          "type": "string"
+        },
+        "url": {
+          "description": "Final video URL.",
+          "markdownDescription": "Final video URL.",
+          "type": "string"
+        },
+        "view_count": {
+          "description": "How many users have watched the video on the platform.",
+          "markdownDescription": "How many users have watched the video on the platform.",
+          "type": "number"
+        },
+        "was_live": {
+          "description": "Whether this video was originally a live stream.",
+          "markdownDescription": "Whether this video was originally a live stream.",
+          "type": "boolean"
+        },
+        "webpage_url": {
+          "description": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again. (It will be set by YoutubeDL if it's missing)",
+          "markdownDescription": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again.\n(It will be set by YoutubeDL if it's missing)",
+          "type": "string"
+        },
+        "webpage_url_basename": {
+          "type": "string"
+        },
+        "webpage_url_domain": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ext",
+        "format",
+        "formats",
+        "id",
+        "player_url",
+        "playlist_id",
+        "playlist_webpage_url",
+        "thumbnails",
+        "title",
+        "url"
+      ],
+      "type": "object"
+    },
+    "Subformat": {
+      "anyOf": [
+        {
+          "properties": {
+            "ext": {
+              "type": "string"
+            },
+            "http_headers": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "A dictionary of additional HTTP headers to add to the request.",
+              "markdownDescription": "A dictionary of additional HTTP headers to add to the request.",
+              "type": "object"
+            },
+            "impersonate": {
+              "$ref": "#/definitions/Impersonate",
+              "description": "Impersonate target(s); same as the \"formats\" field \"ext\" will be calculated from URL if missing",
+              "markdownDescription": "Impersonate target(s); same as the \"formats\" field \"ext\" will be calculated from URL if missing"
+            },
+            "name": {
+              "description": "Name or description of the subtitles",
+              "markdownDescription": "Name or description of the subtitles",
+              "type": "string"
+            },
+            "url": {
+              "description": "A URL pointing to the subtitles file",
+              "markdownDescription": "A URL pointing to the subtitles file",
+              "type": "string"
+            }
+          },
+          "required": ["ext", "url"],
+          "type": "object"
+        },
+        {
+          "properties": {
+            "data": {
+              "description": "The subtitles file contents",
+              "markdownDescription": "The subtitles file contents",
+              "type": "string"
+            },
+            "ext": {
+              "type": "string"
+            },
+            "http_headers": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "A dictionary of additional HTTP headers to add to the request.",
+              "markdownDescription": "A dictionary of additional HTTP headers to add to the request.",
+              "type": "object"
+            },
+            "impersonate": {
+              "$ref": "#/definitions/Impersonate",
+              "description": "Impersonate target(s); same as the \"formats\" field \"ext\" will be calculated from URL if missing",
+              "markdownDescription": "Impersonate target(s); same as the \"formats\" field \"ext\" will be calculated from URL if missing"
+            },
+            "name": {
+              "description": "Name or description of the subtitles",
+              "markdownDescription": "Name or description of the subtitles",
+              "type": "string"
+            }
+          },
+          "required": ["data", "ext"],
+          "type": "object"
+        }
+      ]
+    },
+    "Thumbnail": {
+      "properties": {
+        "ext": {
+          "description": "actual image extension if not given in URL",
+          "markdownDescription": "actual image extension if not given in URL",
+          "type": "string"
+        },
+        "filesize": {
+          "type": "number"
+        },
+        "height": {
+          "type": "number"
+        },
+        "http_headers": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "HTTP headers for the request",
+          "markdownDescription": "HTTP headers for the request",
+          "type": "object"
+        },
+        "id": {
+          "description": "Thumbnail format ID",
+          "markdownDescription": "Thumbnail format ID",
+          "type": "string"
+        },
+        "preference": {
+          "description": "quality of the image",
+          "markdownDescription": "quality of the image",
+          "type": "number"
+        },
+        "resolution": {
+          "deprecated": true,
+          "description": "\"{width}x{height}\",",
+          "markdownDescription": "\"{width}x{height}\",",
+          "type": "string"
+        },
+        "url": {
+          "description": "Thumbnail URL",
+          "markdownDescription": "Thumbnail URL",
+          "type": "string"
+        },
+        "width": {
+          "type": "number"
+        }
+      },
+      "required": ["url"],
+      "type": "object"
+    },
+    "Version": {
+      "properties": {
+        "current_git_head": {
+          "type": "null"
+        },
+        "release_git_head": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "current_git_head",
+        "release_git_head",
+        "repository"
+      ],
+      "type": "object"
+    },
+    "YtDlpInfo": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/YtDlpInfoVideo"
+        },
+        {
+          "$ref": "#/definitions/YtDlpInfoPlaylist"
+        },
+        {
+          "$ref": "#/definitions/YtDlpInfoMultiVideo"
+        },
+        {
+          "$ref": "#/definitions/YtDlpInfoUrl"
+        },
+        {
+          "$ref": "#/definitions/YtDlpInfoUrlTransparent"
+        }
+      ]
+    },
+    "YtDlpInfoMultiVideo": {
+      "properties": {
+        "__files_to_move": {
+          "type": "object"
+        },
+        "__x_forwarded_for_ip": {
+          "type": "string"
+        },
+        "_type": {
+          "const": "multi_video",
+          "type": "string"
+        },
+        "_version": {
+          "$ref": "#/definitions/Version"
+        },
+        "description": {
+          "type": "string"
+        },
+        "entries": {
+          "items": {
+            "$ref": "#/definitions/PlaylistEntry"
+          },
+          "type": "array"
+        },
+        "epoch": {
+          "type": "number"
+        },
+        "extractor": {
+          "type": "string"
+        },
+        "extractor_key": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "webpage_url": {
+          "description": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again. (It will be set by YoutubeDL if it's missing)",
+          "markdownDescription": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again.\n(It will be set by YoutubeDL if it's missing)",
+          "type": "string"
+        }
+      },
+      "required": ["_type", "title", "entries", "_version"],
+      "type": "object"
+    },
+    "YtDlpInfoPlaylist": {
+      "properties": {
+        "__files_to_move": {
+          "type": "object"
+        },
+        "__x_forwarded_for_ip": {
+          "type": "string"
+        },
+        "_type": {
+          "const": "playlist",
+          "type": "string"
+        },
+        "_version": {
+          "$ref": "#/definitions/Version"
+        },
+        "description": {
+          "type": "string"
+        },
+        "entries": {
+          "items": {
+            "$ref": "#/definitions/PlaylistEntry"
+          },
+          "type": "array"
+        },
+        "epoch": {
+          "type": "number"
+        },
+        "extractor": {
+          "type": "string"
+        },
+        "extractor_key": {
+          "type": "string"
+        },
+        "playlist_count": {
+          "type": "number"
+        },
+        "title": {
+          "type": "string"
+        },
+        "webpage_url": {
+          "description": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again. (It will be set by YoutubeDL if it's missing)",
+          "markdownDescription": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again.\n(It will be set by YoutubeDL if it's missing)",
+          "type": "string"
+        }
+      },
+      "required": ["_type", "title", "entries", "_version"],
+      "type": "object"
+    },
+    "YtDlpInfoUrl": {
+      "properties": {
+        "_type": {
+          "const": "url",
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": ["_type", "url"],
+      "type": "object"
+    },
+    "YtDlpInfoUrlTransparent": {
+      "properties": {
+        "_type": {
+          "const": "url_transparent",
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      },
+      "required": ["_type", "url"],
+      "type": "object"
+    },
+    "YtDlpInfoVideo": {
+      "properties": {
+        "__post_extractor": {
+          "$comment": "() => { [key in string]: unknown }",
+          "description": "A function to be called just before the metadata is written to either disk, logger or console. The function must return a dict which will be added to the info_dict. This is useful for additional information that is time-consuming to extract. Note that the fields thus extracted will not be available to output template and match_filter. So, only \"comments\" and \"comment_count\" are currently allowed to be extracted via this method.",
+          "markdownDescription": "A function to be called just before the metadata is written to either disk, logger or console.\nThe function must return a dict which will be added to the info_dict.\nThis is useful for additional information that is time-consuming to extract.\nNote that the fields thus extracted will not be available to output template and match_filter.\nSo, only \"comments\" and \"comment_count\" are currently allowed to be extracted via this method."
+        },
+        "__x_forwarded_for_ip": {
+          "type": "string"
+        },
+        "_format_sort_fields": {
+          "description": "A list of fields to use for sorting formats",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of fields to use for sorting formats",
+          "type": "array"
+        },
+        "_old_archive_ids": {
+          "description": "A list of old archive ids needed for backward compatibility. Use yt_dlp.utils.make_archive_id to generate ids",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of old archive ids needed for backward compatibility.\nUse yt_dlp.utils.make_archive_id to generate ids",
+          "type": "array"
+        },
+        "_type": {
+          "const": "video",
+          "type": "string"
+        },
+        "_version": {
+          "$ref": "#/definitions/Version"
+        },
+        "age_limit": {
+          "description": "Age restriction for the video, as an integer (years)",
+          "markdownDescription": "Age restriction for the video, as an integer (years)",
+          "type": "number"
+        },
+        "album": {
+          "description": "Title of the album the track belongs to.",
+          "markdownDescription": "Title of the album the track belongs to.",
+          "type": "string"
+        },
+        "album_artist": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.album_artists }\" instead.",
+          "description": "All artists appeared on the album, comma-separated.",
+          "markdownDescription": "All artists appeared on the album, comma-separated.",
+          "type": "string"
+        },
+        "album_artists": {
+          "description": "List of all artists appeared on the album. E.g. [\"Ash Borer\", \"Fell Voices\"] or [\"Various Artists\"]. Useful for splits and compilations.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of all artists appeared on the album.\nE.g. [\"Ash Borer\", \"Fell Voices\"] or [\"Various Artists\"].\nUseful for splits and compilations.",
+          "type": "array"
+        },
+        "album_type": {
+          "description": "Type of the album (e.g. \"Demo\", \"Full-length\", \"Split\", \"Compilation\", etc).",
+          "markdownDescription": "Type of the album (e.g. \"Demo\", \"Full-length\", \"Split\", \"Compilation\", etc).",
+          "type": "string"
+        },
+        "alt_title": {
+          "description": "A secondary title of the video.",
+          "markdownDescription": "A secondary title of the video.",
+          "type": "string"
+        },
+        "artist": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.artists }\" instead.",
+          "description": "Artist(s) of the track, comma-separated.",
+          "markdownDescription": "Artist(s) of the track, comma-separated.",
+          "type": "string"
+        },
+        "artists": {
+          "description": "List of artists of the track.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of artists of the track.",
+          "type": "array"
+        },
+        "automatic_captions": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/definitions/Subformat"
+            },
+            "type": "array"
+          },
+          "description": "Like 'subtitles'; contains automatically generated captions instead of normal subtitles",
+          "markdownDescription": "Like 'subtitles'; contains automatically generated captions instead of normal subtitles",
+          "type": "object"
+        },
+        "availability": {
+          "description": "Under what condition the video is available. One of:\n- 'private'\n- 'premium_only'\n- 'subscriber_only'\n- 'needs_auth'\n- 'unlisted'\n- 'public' Use 'InfoExtractor._availability' to set it",
+          "enum": [
+            "private",
+            "premium_only",
+            "subscriber_only",
+            "needs_auth",
+            "unlisted",
+            "public"
+          ],
+          "markdownDescription": "Under what condition the video is available.\nOne of:\n- 'private'\n- 'premium_only'\n- 'subscriber_only'\n- 'needs_auth'\n- 'unlisted'\n- 'public'\nUse 'InfoExtractor._availability' to set it",
+          "type": "string"
+        },
+        "average_rating": {
+          "description": "Average rating given by users, the scale used depends on the webpage",
+          "markdownDescription": "Average rating given by users, the scale used depends on the webpage",
+          "type": "number"
+        },
+        "cast": {
+          "description": "A list of the video cast",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of the video cast",
+          "type": "array"
+        },
+        "categories": {
+          "description": "A list of categories that the video falls in",
+          "examples": [["Sports", "Berlin"]],
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of categories that the video falls in",
+          "type": "array"
+        },
+        "channel": {
+          "description": "Full name of the channel the video is uploaded on. Note that channel fields may or may not repeat uploader fields. This depends on a particular extractor.",
+          "markdownDescription": "Full name of the channel the video is uploaded on.\nNote that channel fields may or may not repeat uploader fields.\nThis depends on a particular extractor.",
+          "type": "string"
+        },
+        "channel_follower_count": {
+          "description": "Number of followers of the channel.",
+          "markdownDescription": "Number of followers of the channel.",
+          "type": "number"
+        },
+        "channel_id": {
+          "description": "Id of the channel.",
+          "markdownDescription": "Id of the channel.",
+          "type": "string"
+        },
+        "channel_is_verified": {
+          "description": "Whether the channel is verified on the platform.",
+          "markdownDescription": "Whether the channel is verified on the platform.",
+          "type": "boolean"
+        },
+        "channel_url": {
+          "description": "Full URL to a channel webpage.",
+          "markdownDescription": "Full URL to a channel webpage.",
+          "type": "string"
+        },
+        "chapter": {
+          "description": "Name or title of the chapter the video belongs to.",
+          "markdownDescription": "Name or title of the chapter the video belongs to.",
+          "type": "string"
+        },
+        "chapter_id": {
+          "description": "Id of the chapter the video belongs to, as a unicode string.",
+          "markdownDescription": "Id of the chapter the video belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "chapter_number": {
+          "description": "Number of the chapter the video belongs to, as an integer.",
+          "markdownDescription": "Number of the chapter the video belongs to, as an integer.",
+          "type": "number"
+        },
+        "chapters": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "properties": {
+              "end_time": {
+                "description": "The end time of the chapter in seconds (optional: core code can determine this value from the next chapter's start_time or the video's duration)",
+                "markdownDescription": "The end time of the chapter in seconds\n(optional: core code can determine this value from the next chapter's start_time or the video's duration)",
+                "type": "number"
+              },
+              "start_time": {
+                "description": "The start time of the chapter in seconds",
+                "markdownDescription": "The start time of the chapter in seconds",
+                "type": "number"
+              },
+              "title": {
+                "description": "The title of the chapter",
+                "markdownDescription": "The title of the chapter",
+                "type": "string"
+              }
+            },
+            "required": ["start_time"],
+            "type": "object"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "columns": {
+          "description": "Number of columns in each storyboard fragment, as an integer",
+          "markdownDescription": "Number of columns in each storyboard fragment, as an integer",
+          "type": "number"
+        },
+        "comment_count": {
+          "description": "Number of comments on the video",
+          "markdownDescription": "Number of comments on the video",
+          "type": "number"
+        },
+        "comments": {
+          "description": "A list of comments, each with one or more of the following properties",
+          "items": {
+            "$ref": "#/definitions/Comment"
+          },
+          "markdownDescription": "A list of comments, each with one or more of the following properties",
+          "type": "array"
+        },
+        "composer": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.composers }\" instead.",
+          "description": "Composer(s) of the piece, comma-separated.",
+          "markdownDescription": "Composer(s) of the piece, comma-separated.",
+          "type": "string"
+        },
+        "composers": {
+          "description": "List of composers of the piece.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of composers of the piece.",
+          "type": "array"
+        },
+        "concurrent_view_count": {
+          "description": "How many users are currently watching the video on the platform.",
+          "markdownDescription": "How many users are currently watching the video on the platform.",
+          "type": "number"
+        },
+        "creator": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.creators }\" instead.",
+          "description": "The creator of the video.",
+          "markdownDescription": "The creator of the video.",
+          "type": "string"
+        },
+        "creators": {
+          "description": "List of creators of the video.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of creators of the video.",
+          "type": "array"
+        },
+        "description": {
+          "description": "Full video description.",
+          "markdownDescription": "Full video description.",
+          "type": "string"
+        },
+        "direct": {
+          "description": "True if a direct video file was given (must only be set by GenericIE)",
+          "markdownDescription": "True if a direct video file was given (must only be set by GenericIE)",
+          "type": "boolean"
+        },
+        "disc_number": {
+          "description": "Number of the disc or other physical medium the track belongs to, as an integer.",
+          "markdownDescription": "Number of the disc or other physical medium the track belongs to, as an integer.",
+          "type": "number"
+        },
+        "dislike_count": {
+          "description": "Number of negative ratings of the video",
+          "markdownDescription": "Number of negative ratings of the video",
+          "type": "number"
+        },
+        "display_id": {
+          "description": "An alternative identifier for the video, not necessarily unique, but available before title. Typically, id is something like: \"4234987\", title \"Dancing naked mole rats\", and display_id \"dancing-naked-mole-rats\"",
+          "markdownDescription": "An alternative identifier for the video, not necessarily unique, but available before title.\nTypically, id is something like:\n\"4234987\", title \"Dancing naked mole rats\", and display_id \"dancing-naked-mole-rats\"",
+          "type": "string"
+        },
+        "duration": {
+          "description": "Length of the video in seconds, as an integer or float.",
+          "markdownDescription": "Length of the video in seconds, as an integer or float.",
+          "type": "number"
+        },
+        "end_time": {
+          "description": "Time in seconds where the reproduction should end, as specified in the URL.",
+          "markdownDescription": "Time in seconds where the reproduction should end, as specified in the URL.",
+          "type": "number"
+        },
+        "episode": {
+          "description": "Title of the video episode. Unlike mandatory video title field, this field should denote the exact title of the video episode without any kind of decoration.",
+          "markdownDescription": "Title of the video episode. Unlike mandatory video title field,\nthis field should denote the exact title of the video episode without any kind of decoration.",
+          "type": "string"
+        },
+        "episode_id": {
+          "description": "Id of the video episode, as a unicode string.",
+          "markdownDescription": "Id of the video episode, as a unicode string.",
+          "type": "string"
+        },
+        "episode_number": {
+          "description": "Number of the video episode within a season, as an integer.",
+          "markdownDescription": "Number of the video episode within a season, as an integer.",
+          "type": "number"
+        },
+        "ext": {
+          "description": "Video filename extension.",
+          "markdownDescription": "Video filename extension.",
+          "type": "string"
+        },
+        "extractor": {
+          "type": "string"
+        },
+        "extractor_key": {
+          "type": "string"
+        },
+        "format": {
+          "description": "The video format, defaults to ext (used for --get-format)",
+          "markdownDescription": "The video format, defaults to ext (used for --get-format)",
+          "type": "string"
+        },
+        "formats": {
+          "description": "A list of dictionaries for each format available, ordered from worst to best quality.",
+          "items": {
+            "$ref": "#/definitions/Format"
+          },
+          "markdownDescription": "A list of dictionaries for each format available, ordered from worst to best quality.",
+          "type": "array"
+        },
+        "genre": {
+          "deprecated": "Use \"{@link YtDlpInfoEntry.genres }\" instead.",
+          "description": "Genre(s) of the track, comma-separated.",
+          "markdownDescription": "Genre(s) of the track, comma-separated.",
+          "type": "string"
+        },
+        "genres": {
+          "description": "List of genres of the track.",
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "List of genres of the track.",
+          "type": "array"
+        },
+        "heatmap": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "properties": {
+              "end_time": {
+                "description": "The end time of the data point in seconds",
+                "markdownDescription": "The end time of the data point in seconds",
+                "type": "number"
+              },
+              "start_time": {
+                "description": "The start time of the data point in seconds",
+                "markdownDescription": "The start time of the data point in seconds",
+                "type": "number"
+              },
+              "value": {
+                "description": "The normalized value of the data point (float between 0 and 1)",
+                "markdownDescription": "The normalized value of the data point (float between 0 and 1)",
+                "type": "number"
+              }
+            },
+            "required": ["start_time", "end_time", "value"],
+            "type": "object"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "id": {
+          "type": "string"
+        },
+        "is_live": {
+          "description": "Whether this video is a live stream that goes on instead of a fixed-length video.",
+          "markdownDescription": "Whether this video is a live stream that goes on instead of a fixed-length video.",
+          "type": "boolean"
+        },
+        "license": {
+          "description": "License name the video is licensed under.",
+          "markdownDescription": "License name the video is licensed under.",
+          "type": "string"
+        },
+        "like_count": {
+          "description": "Number of positive ratings of the video",
+          "markdownDescription": "Number of positive ratings of the video",
+          "type": "number"
+        },
+        "live_status": {
+          "description": "One of:\n- None (=unknown)\n- 'is_live'\n- 'is_upcoming'\n- 'was_live'\n- 'not_live'\n- 'post_live' (was live, but VOD is not yet processed)\n\nIf absent, automatically set from is_live, was_live",
+          "enum": [
+            "is_live",
+            "is_upcoming",
+            "was_live",
+            "not_live",
+            "post_live",
+            null
+          ],
+          "markdownDescription": "One of:\n- None (=unknown)\n- 'is_live'\n- 'is_upcoming'\n- 'was_live'\n- 'not_live'\n- 'post_live' (was live, but VOD is not yet processed)\n\nIf absent, automatically set from is_live, was_live",
+          "type": ["string", "null"]
+        },
+        "location": {
+          "description": "Physical location where the video was filmed.",
+          "markdownDescription": "Physical location where the video was filmed.",
+          "type": "string"
+        },
+        "media_type": {
+          "description": "The type of media as classified by the site, e.g. \"episode\", \"clip\", \"trailer\"",
+          "markdownDescription": "The type of media as classified by the site,\ne.g. \"episode\", \"clip\", \"trailer\"",
+          "type": "string"
+        },
+        "modified_date": {
+          "description": "The date (YYYYMMDD) when the video was last modified in UTC. If not explicitly set, calculated from modified_timestamp",
+          "markdownDescription": "The date (YYYYMMDD) when the video was last modified in UTC.\nIf not explicitly set, calculated from modified_timestamp",
+          "type": "string"
+        },
+        "modified_timestamp": {
+          "description": "UNIX timestamp of the moment the video was last modified.",
+          "markdownDescription": "UNIX timestamp of the moment the video was last modified.",
+          "type": "number"
+        },
+        "original_url": {
+          "type": "string"
+        },
+        "playable_in_embed": {
+          "description": "Whether this video is allowed to play in embedded players on other sites. Can be True (=always allowed), False (=never allowed), None (=unknown), or a string specifying the criteria for embedability; e.g. 'whitelist'",
+          "markdownDescription": "Whether this video is allowed to play in embedded players on other sites. Can be True (=always allowed),\nFalse (=never allowed), None (=unknown), or a string specifying the criteria for embedability; e.g. 'whitelist'",
+          "type": ["boolean", "null", "string"]
+        },
+        "player_url": {
+          "description": "SWF Player URL (used for rtmpdump).",
+          "markdownDescription": "SWF Player URL (used for rtmpdump).",
+          "type": "string"
+        },
+        "release_date": {
+          "description": "The date (YYYYMMDD) when the video was released in UTC. If not explicitly set, calculated from release_timestamp",
+          "markdownDescription": "The date (YYYYMMDD) when the video was released in UTC.\nIf not explicitly set, calculated from release_timestamp",
+          "type": "string"
+        },
+        "release_timestamp": {
+          "description": "UNIX timestamp of the moment the video was released. If it is not clear whether to use timestamp or this, use the former",
+          "markdownDescription": "UNIX timestamp of the moment the video was released.\nIf it is not clear whether to use timestamp or this, use the former",
+          "type": "number"
+        },
+        "release_year": {
+          "description": "Year (YYYY) as integer when the video or album was released. To be used if no exact release date is known. If not explicitly set, calculated from release_date.",
+          "markdownDescription": "Year (YYYY) as integer when the video or album was released.\nTo be used if no exact release date is known.\nIf not explicitly set, calculated from release_date.",
+          "type": "number"
+        },
+        "repost_count": {
+          "description": "Number of reposts of the video",
+          "markdownDescription": "Number of reposts of the video",
+          "type": "number"
+        },
+        "rows": {
+          "description": "Number of rows in each storyboard fragment, as an integer",
+          "markdownDescription": "Number of rows in each storyboard fragment, as an integer",
+          "type": "number"
+        },
+        "season": {
+          "description": "Title of the season the video episode belongs to.",
+          "markdownDescription": "Title of the season the video episode belongs to.",
+          "type": "string"
+        },
+        "season_id": {
+          "description": "Id of the season the video episode belongs to, as a unicode string.",
+          "markdownDescription": "Id of the season the video episode belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "season_number": {
+          "description": "Number of the season the video episode belongs to, as an integer.",
+          "markdownDescription": "Number of the season the video episode belongs to, as an integer.",
+          "type": "number"
+        },
+        "section_end": {
+          "description": "End time of the section in seconds",
+          "markdownDescription": "End time of the section in seconds",
+          "type": "number"
+        },
+        "section_start": {
+          "description": "Start time of the section in seconds",
+          "markdownDescription": "Start time of the section in seconds",
+          "type": "number"
+        },
+        "series": {
+          "description": "Title of the series or programme the video episode belongs to.",
+          "markdownDescription": "Title of the series or programme the video episode belongs to.",
+          "type": "string"
+        },
+        "series_id": {
+          "description": "Id of the series or programme the video episode belongs to, as a unicode string.",
+          "markdownDescription": "Id of the series or programme the video episode belongs to, as a unicode string.",
+          "type": "string"
+        },
+        "start_time": {
+          "description": "Time in seconds where the reproduction should start, as specified in the URL.",
+          "markdownDescription": "Time in seconds where the reproduction should start, as specified in the URL.",
+          "type": "number"
+        },
+        "subtitles": {
+          "additionalProperties": {
+            "items": {
+              "$ref": "#/definitions/Subformat"
+            },
+            "type": "array"
+          },
+          "description": "The available subtitles as a dictionary in the format {tag: subformats}. \"tag\" is usually a language code, and \"subformats\" is a list sorted from lower to higher preference",
+          "markdownDescription": "The available subtitles as a dictionary in the format {tag: subformats}.\n\"tag\" is usually a language code, and \"subformats\" is a list sorted from lower to higher preference",
+          "type": "object"
+        },
+        "tags": {
+          "description": "A list of tags assigned to the video",
+          "examples": [["sweden", "pop music"]],
+          "items": {
+            "type": "string"
+          },
+          "markdownDescription": "A list of tags assigned to the video",
+          "type": "array"
+        },
+        "thumbnail": {
+          "description": "Full URL to a video thumbnail image.",
+          "markdownDescription": "Full URL to a video thumbnail image.",
+          "type": "string"
+        },
+        "thumbnails": {
+          "description": "A list of dictionaries, with the following entries:",
+          "items": {
+            "$ref": "#/definitions/Thumbnail"
+          },
+          "markdownDescription": "A list of dictionaries, with the following entries:",
+          "type": "array"
+        },
+        "timestamp": {
+          "description": "UNIX timestamp of the moment the video was uploaded",
+          "markdownDescription": "UNIX timestamp of the moment the video was uploaded",
+          "type": "number"
+        },
+        "title": {
+          "type": "string"
+        },
+        "track": {
+          "description": "Title of the track.",
+          "markdownDescription": "Title of the track.",
+          "type": "string"
+        },
+        "track_id": {
+          "description": "Id of the track (useful in case of custom indexing, e.g. 6.iii), as a unicode string.",
+          "markdownDescription": "Id of the track (useful in case of custom indexing, e.g. 6.iii), as a unicode string.",
+          "type": "string"
+        },
+        "track_number": {
+          "description": "Number of the track within an album or a disc, as an integer.",
+          "markdownDescription": "Number of the track within an album or a disc, as an integer.",
+          "type": "number"
+        },
+        "upload_date": {
+          "description": "Video upload date in UTC (YYYYMMDD). If not explicitly set, calculated from timestamp",
+          "markdownDescription": "Video upload date in UTC (YYYYMMDD).\nIf not explicitly set, calculated from timestamp",
+          "type": "string"
+        },
+        "uploader": {
+          "description": "Full name of the video uploader.",
+          "markdownDescription": "Full name of the video uploader.",
+          "type": "string"
+        },
+        "uploader_id": {
+          "description": "Nickname or id of the video uploader.",
+          "markdownDescription": "Nickname or id of the video uploader.",
+          "type": "string"
+        },
+        "uploader_url": {
+          "description": "Full URL to a personal webpage of the video uploader.",
+          "markdownDescription": "Full URL to a personal webpage of the video uploader.",
+          "type": "string"
+        },
+        "url": {
+          "description": "Final video URL.",
+          "markdownDescription": "Final video URL.",
+          "type": "string"
+        },
+        "view_count": {
+          "description": "How many users have watched the video on the platform.",
+          "markdownDescription": "How many users have watched the video on the platform.",
+          "type": "number"
+        },
+        "was_live": {
+          "description": "Whether this video was originally a live stream.",
+          "markdownDescription": "Whether this video was originally a live stream.",
+          "type": "boolean"
+        },
+        "webpage_url": {
+          "description": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again. (It will be set by YoutubeDL if it's missing)",
+          "markdownDescription": "The URL to the video webpage, if given to yt-dlp it should allow to get the same result again.\n(It will be set by YoutubeDL if it's missing)",
+          "type": "string"
+        },
+        "webpage_url_basename": {
+          "type": "string"
+        },
+        "webpage_url_domain": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "_type",
+        "_version",
+        "ext",
+        "format",
+        "formats",
+        "id",
+        "player_url",
+        "thumbnails",
+        "title",
+        "url"
+      ],
+      "type": "object"
+    }
+  }
+}
