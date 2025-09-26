@@ -7,10 +7,6 @@ export type YtDlpInfo =
 
 export type YtDlpInfoVideo = YtDlpInfoEntry & {
   _type: 'video';
-  /**
-   * Final video URL.
-   */
-  url: string;
   __x_forwarded_for_ip?: string;
   _version: Version;
 };
@@ -82,7 +78,20 @@ export type PlaylistEntry = YtDlpInfoEntry & {
   __last_playlist_index?: number | null;
 };
 
-export type YtDlpInfoEntry = {
+export type YtDlpInfoEntry = YtDlpInfoEntryFormats | YtDlpInfoEntryUrl;
+type YtDlpInfoEntryUrl = {
+  /**
+   * Final video URL.
+   */
+  url: string;
+} & YtDlpInfoEntryBase;
+type YtDlpInfoEntryFormats = {
+  /**
+   * A list of dictionaries for each format available, ordered from worst to best quality.
+   */
+  formats: Format[];
+} & YtDlpInfoEntryBase;
+type YtDlpInfoEntryBase = {
   id: string;
   title: string;
   /**
@@ -101,11 +110,6 @@ export type YtDlpInfoEntry = {
    * SWF Player URL (used for rtmpdump).
    */
   player_url: string;
-  /**
-   * A list of dictionaries for each format available, ordered from worst to best quality.
-   */
-  formats: Format[];
-
   extractor?: string;
   extractor_key?: string;
   /**
