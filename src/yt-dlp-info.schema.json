@@ -643,9 +643,11 @@
         {
           "properties": {
             "client": {
+              "enum": ["chrome", "firefox", "edge", null],
               "type": ["string", "null"]
             },
             "os": {
+              "enum": ["windows", "linux", "macos", "android", "ios", null],
               "type": ["string", "null"]
             },
             "os_version": {

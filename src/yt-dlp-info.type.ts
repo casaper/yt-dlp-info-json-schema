@@ -1088,14 +1088,24 @@ export type Format = {
  */
 export type Impersonate =
   | boolean
-  | string
-  | string[]
+  | ImpersonateStr
+  | ImpersonateStr[]
   | {
-      client: string | null;
+      client: ImpersonateClientBase | null;
       version: string | null;
-      os: string | null;
+      os: ImpersonateOsBase | null;
       os_version: string | null;
     };
+
+type ImpersonateStr =
+  | ImpersonateClient
+  | `${ImpersonateClient}:${ImpersonateOs}`;
+type ImpersonateClient =
+  | ImpersonateClientBase
+  | `${ImpersonateClientBase}-${string}`;
+type ImpersonateClientBase = 'chrome' | 'edge' | 'firefox' | 'safari' | 'tor';
+type ImpersonateOs = ImpersonateOsBase | `${ImpersonateOsBase}-${string}`;
+type ImpersonateOsBase = 'windows' | 'linux' | 'macos' | 'android' | 'ios';
 
 export type Thumbnail = {
   /**
